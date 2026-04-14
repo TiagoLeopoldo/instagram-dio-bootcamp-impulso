@@ -11,8 +11,6 @@ body {
     width: 100%;
     min-height: 100vh;
     background-color: rgb(243, 243, 243);
-    margin: 0;
-    padding: 0;
     display: flex;
     justify-content: center;
 }
@@ -38,8 +36,8 @@ body {
 
 .instagram-continue {
     display: flex;
-    align-items: center; /* horizontal */
-    justify-content: space-around; /* vertical */
+    align-items: center;
+    justify-content: space-around;
     flex-direction: column;
     width: 50%;
     min-height: 34rem;
@@ -126,9 +124,6 @@ body {
 .app-download:nth-child(2) {
     background-image: url('./img/googleplay-button.png');
 }
-
-/* media queries */
-
 
 @media (max-width: 1024px) {
     .instagram-wrapper {
